@@ -3,7 +3,7 @@
 
 This is an enterprise application for CRM solutions.
 
-# Problem statement 👍
+# Problem statement :
  
 In the financial domain, One has a plethora of clients. My father is in insurance and security business. One of the things he is currently struggling to do is maintain a ledger of clients for which there are details regarding Term Deposits (Fix Deposits) which are currently stored in the paper and older software.
 
@@ -26,7 +26,11 @@ The solution implemented by New web applications:
 * 5. Custom user support provided.
 * 6. The system is highly modifiable for custom use cases.
 
+### Available Plans for your Team:
+1.  Free Pack : 
+2.  Starter Enterprise Pack :
+3.  Pro Enterprise Pack :
 
-
+Please Contact Sales Team From Below for more details:
  
 
